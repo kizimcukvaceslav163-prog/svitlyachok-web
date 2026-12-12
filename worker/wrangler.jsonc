@@ -1,0 +1,37 @@
+{
+    "name":  "svitlyachok-web-push",
+    "main":  "index.js",
+    "compatibility_date":  "2025-04-01",
+    "triggers":  {
+                     "crons":  [
+                                   "*/5 * * * *"
+                               ]
+                 },
+    "kv_namespaces":  [
+                          {
+                              "binding":  "SUBSCRIPTIONS",
+                              "id":  "ffb94e83c4044693af435698103932a3"
+                          }
+                      ],
+    "durable_objects":  {
+                            "bindings":  [
+                                             {
+                                                 "name":  "DEVICES",
+                                                 "class_name":  "Device"
+                                             }
+                                         ]
+                        },
+    "migrations":  [
+                       {
+                           "tag":  "v1",
+                           "new_sqlite_classes":  [
+                                                      "Device"
+                                                  ]
+                       }
+                   ],
+    "vars":  {
+                 "PAGES_ORIGIN":  "https://kizimcukvaceslav163-prog.github.io",
+                 "VAPID_SUBJECT":  "mailto:kizimcukvaceslav163@gmail.com",
+                 "VAPID_PUBLIC":  "BOBL3CPWdmkhudrjWZREy2tQgsRRwrKluZWIRKuZvDm_RgsG3kYMvYGYkV_l4700YqTfC8sTSex-hpa6VB5VOG0"
+             }
+}

@@ -1,0 +1,27 @@
+<!doctype html><html lang="uk"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0E0E14"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="referrer" content="no-referrer">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/180.png"><link rel="icon" href="./icons/192.png">
+<link rel="stylesheet" href="./styles.css"><script type="module" src="./app.js"></script><title>Світлячок</title></head>
+<body><main><header><img src="./icons/180.png" alt="" width="40" height="40"><h1 data-t="Name"></h1><span id="wall"></span></header>
+<div id="home"><section class="sky"><div class="stars"></div><div class="moon"></div><div class="ridge"></div><div class="ridge near"></div>
+<div class="animal" id="animal"><div class="shape"></div><img id="art" hidden alt=""><div class="drops"><i></i><i></i></div></div>
+<div class="speech"><small data-t="Now"></small><h2 id="status"></h2><p id="caption"></p><p id="count"></p></div></section>
+<section class="panel"><div class="row"><h2 data-t="Scale"></h2><button id="refresh" data-t="Refresh"></button></div><p id="location"></p>
+<div id="track" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="47" data-label="Scale"><div id="flies"></div><i id="marker"></i></div>
+<div class="axis"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div><p id="picked"></p>
+<div class="row"><button id="today" data-t="Today"></button><button id="tomorrow" data-t="Tomorrow"></button></div>
+<div id="intervals"></div><small id="stamp"></small></section>
+<details id="note"><summary data-t="Notice"></summary><p lang="uk" id="notice"></p></details>
+<button id="share" data-t="Share"></button><p id="feedback" role="status"></p><textarea id="copyText" readonly hidden></textarea></div>
+<section id="pack" class="panel" hidden><h2 data-t="Pack"></h2><div id="checks"></div></section>
+<section id="settings" class="panel" hidden><h2><button id="unlock" data-t="Settings"></button></h2>
+<label><span data-t="SearchRegion"></span><input id="search" type="search"></label>
+<label><span data-t="Region"></span><select id="region"></select></label><label id="groupWrap"><span data-t="Group"></span><select id="group"></select></label>
+<label><span data-t="Language"></span><select id="language"></select></label>
+<label class="check"><input type="checkbox" id="motion"><span data-t="Motion"></span></label>
+<h3 data-t="Push"></h3><label><span data-t="Lead"></span><select id="lead"></select></label><p id="pushHint" role="status"></p>
+<button id="enable" data-t="Enable" hidden></button><button id="disable" data-t="Disable" hidden></button><button id="test" data-t="Test" hidden></button></section>
+<p id="storage" hidden data-t="Disk"></p></main>
+<nav><button data-page="home"><b>☾</b><span data-t="Home"></span></button><button data-page="pack"><b>✓</b><span data-t="Pack"></span></button><button data-page="settings"><b>⚙</b><span data-t="Settings"></span></button></nav></body></html>
