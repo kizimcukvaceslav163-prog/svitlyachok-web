@@ -1,6 +1,6 @@
-const prefix='firefly:'+self.registration.scope+'|',version=prefix+'2';
-const cats=['sleep','wake','happy','sad','cry'].map(name=>'assets/cats/'+name+'.png');
-const shell=['index.html','styles.css','app.js','sources.js','schedule.js','push-client.js','config.js','i18n.js','manifest.webmanifest','icons/180.png','icons/192.png','icons/512.png',...cats];
+const prefix='firefly:'+self.registration.scope+'|',version=prefix+'3';
+const cats=['cat','dog','bear','mouse','penguin','fox','owl','jerboa'].flatMap(p=>['sleep','wake','happy','sad','cry'].map(name=>'assets/pets/'+p+'/'+name+'.png'));
+const shell=['index.html','styles.css','app.js','themes.js','sources.js','schedule.js','push-client.js','config.js','i18n.js','manifest.webmanifest','icons/180.png','icons/192.png','icons/512.png',...cats];
 const url=path=>new URL(path,self.registration.scope).href, files=new Set(shell.map(url));
 self.addEventListener('install',event=>event.waitUntil(caches.open(version).then(c=>c.addAll(shell.map(f=>new Request(url(f),{cache:'reload'}))))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
